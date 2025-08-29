@@ -28,11 +28,11 @@ export function AddCourseDialog({ children, onAddCourse }: AddCourseDialogProps)
 
   const handleSubmit = () => {
     if (!name.trim()) {
-      setError('Course name is required.');
+      setError('Le nom du cours est requis.');
       return;
     }
     if (coefficient <= 0) {
-      setError('Coefficient must be positive.');
+      setError('Le coefficient doit être positif.');
       return;
     }
     setError('');
@@ -47,22 +47,22 @@ export function AddCourseDialog({ children, onAddCourse }: AddCourseDialogProps)
       <DialogTrigger asChild>{children}</DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">
         <DialogHeader>
-          <DialogTitle>Add New Course</DialogTitle>
+          <DialogTitle>Ajouter un nouveau cours</DialogTitle>
           <DialogDescription>
-            Enter the details for your new course.
+            Entrez les détails de votre nouveau cours.
           </DialogDescription>
         </DialogHeader>
         <div className="grid gap-4 py-4">
           <div className="grid grid-cols-4 items-center gap-4">
             <Label htmlFor="name" className="text-right">
-              Name
+              Nom
             </Label>
             <Input
               id="name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               className="col-span-3"
-              placeholder="e.g. History"
+              placeholder="ex: Histoire"
             />
           </div>
           <div className="grid grid-cols-4 items-center gap-4">
@@ -82,7 +82,7 @@ export function AddCourseDialog({ children, onAddCourse }: AddCourseDialogProps)
           {error && <p className="text-sm font-medium text-destructive text-center col-span-4">{error}</p>}
         </div>
         <DialogFooter>
-          <Button type="submit" onClick={handleSubmit}>Save course</Button>
+          <Button type="submit" onClick={handleSubmit}>Enregistrer le cours</Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>

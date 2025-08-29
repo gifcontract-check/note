@@ -21,10 +21,10 @@ export function GpaOverview({ currentGpa, targetGpa, setTargetGpa }: GpaOverview
     <Card className="shadow-lg h-full">
       <CardHeader>
         <CardTitle className="flex items-center justify-between">
-          <span>Overall GPA</span>
+          <span>Moyenne Générale</span>
             <Target className="h-5 w-5 text-muted-foreground" />
         </CardTitle>
-        <CardDescription>Your current academic standing.</CardDescription>
+        <CardDescription>Votre situation académique actuelle.</CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
         <div className="flex items-baseline justify-center text-center">
@@ -35,7 +35,7 @@ export function GpaOverview({ currentGpa, targetGpa, setTargetGpa }: GpaOverview
         <Progress value={progressValue} className="h-3" />
         
         <div className="space-y-2">
-            <Label htmlFor="target-gpa" className="text-sm font-medium">Target GPA</Label>
+            <Label htmlFor="target-gpa" className="text-sm font-medium">Moyenne Cible</Label>
             <Input 
               id="target-gpa"
               type="number" 

@@ -13,8 +13,8 @@ export function CourseList({ courses, targetGpa, onAddGrade, onDeleteGrade, onDe
   if (courses.length === 0) {
     return (
       <div className="text-center py-16 border-2 border-dashed rounded-lg mt-4">
-        <h3 className="text-lg font-medium text-muted-foreground">No courses yet!</h3>
-        <p className="text-sm text-muted-foreground">Click "Add Course" to get started.</p>
+        <h3 className="text-lg font-medium text-muted-foreground">Aucun cours pour l'instant !</h3>
+        <p className="text-sm text-muted-foreground">Cliquez sur "Ajouter un cours" pour commencer.</p>
       </div>
     );
   }

@@ -12,14 +12,14 @@ interface OverviewChartProps {
 export function OverviewChart({ courses }: OverviewChartProps) {
     const chartData = courses.map(course => ({
         name: course.name.length > 15 ? course.name.substring(0, 12) + '...' : course.name,
-        Average: parseFloat(calculateCourseAverage(course.grades).toFixed(2)),
-    })).filter(c => c.Average > 0);
+        Moyenne: parseFloat(calculateCourseAverage(course.grades).toFixed(2)),
+    })).filter(c => c.Moyenne > 0);
 
     return (
         <Card className="shadow-lg h-full">
             <CardHeader>
-                <CardTitle>Course Performance</CardTitle>
-                <CardDescription>A comparison of your average in each course.</CardDescription>
+                <CardTitle>Performance par Cours</CardTitle>
+                <CardDescription>Une comparaison de votre moyenne dans chaque cours.</CardDescription>
             </CardHeader>
             <CardContent>
                 {chartData.length > 0 ? (
@@ -37,13 +37,13 @@ export function OverviewChart({ courses }: OverviewChartProps) {
                                     }}
                                     cursor={{ fill: 'hsl(var(--secondary))' }}
                                 />
-                                <Bar dataKey="Average" fill="hsl(var(--primary))" radius={[4, 4, 0, 0]} />
+                                <Bar dataKey="Moyenne" fill="hsl(var(--primary))" radius={[4, 4, 0, 0]} />
                             </BarChart>
                         </ResponsiveContainer>
                     </div>
                 ) : (
                     <div className="h-[300px] flex items-center justify-center text-muted-foreground">
-                        <p>Add grades to see your performance chart.</p>
+                        <p>Ajoutez des notes pour voir votre graphique de performance.</p>
                     </div>
                 )}
             </CardContent>

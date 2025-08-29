@@ -14,29 +14,29 @@ import { OverviewChart } from './overview-chart';
 const initialCourses: Course[] = [
   {
     id: '1',
-    name: 'Mathematics',
+    name: 'Mathématiques',
     coefficient: 4,
     grades: [
-      { id: 'g1', name: 'Exam 1', score: 15, weight: 2 },
+      { id: 'g1', name: 'Examen 1', score: 15, weight: 2 },
       { id: 'g2', name: 'Quiz', score: 12, weight: 1 },
-      { id: 'g3', name: 'Homework', score: 18, weight: 1 },
+      { id: 'g3', name: 'Devoir', score: 18, weight: 1 },
     ],
   },
   {
     id: '2',
-    name: 'Physics',
+    name: 'Physique',
     coefficient: 3,
     grades: [
-      { id: 'g4', name: 'Lab Report', score: 17, weight: 1 },
-      { id: 'g5', name: 'Exam 1', score: 11, weight: 2 },
+      { id: 'g4', name: 'Rapport de labo', score: 17, weight: 1 },
+      { id: 'g5', name: 'Examen 1', score: 11, weight: 2 },
     ],
   },
   {
     id: '3',
-    name: 'Literature',
+    name: 'Littérature',
     coefficient: 2,
     grades: [
-       { id: 'g6', name: 'Essay', score: 14, weight: 2 },
+       { id: 'g6', name: 'Essai', score: 14, weight: 2 },
     ]
   }
 ];
@@ -110,11 +110,11 @@ export function Dashboard() {
             </div>
         </div>
         <div className="mt-12 flex justify-between items-center">
-          <h2 className="text-2xl font-bold tracking-tight">My Courses</h2>
+          <h2 className="text-2xl font-bold tracking-tight">Mes Cours</h2>
           <AddCourseDialog onAddCourse={addCourse}>
             <Button>
               <PlusCircle className="mr-2 h-4 w-4" />
-              Add Course
+              Ajouter un cours
             </Button>
           </AddCourseDialog>
         </div>

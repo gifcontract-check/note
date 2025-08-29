@@ -14,7 +14,7 @@ export const calculateCourseAverage = (grades: Grade[]): number => {
 };
 
 export const calculateOverallAverage = (courses: Course[]): number => {
-  const coursesWithGrades = courses.filter(course => course.grades.length > 0);
+  const coursesWithGrades = courses.filter(course => course.grades.length > 0 || course.coefficient > 0);
   if (coursesWithGrades.length === 0) {
     return 0;
   }

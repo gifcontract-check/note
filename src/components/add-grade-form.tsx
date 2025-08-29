@@ -20,15 +20,15 @@ export function AddGradeForm({ onAddGrade }: AddGradeFormProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (score === '' || +score < 0 || +score > 20) {
-        toast({ title: "Invalid Score", description: "Score must be between 0 and 20.", variant: "destructive" });
+        toast({ title: "Score invalide", description: "Le score doit être compris entre 0 et 20.", variant: "destructive" });
         return;
     }
     if (weight === '' || +weight <= 0) {
-        toast({ title: "Invalid Weight", description: "Weight must be positive.", variant: "destructive" });
+        toast({ title: "Poids invalide", description: "Le poids doit être positif.", variant: "destructive" });
         return;
     }
     if (!name.trim()) {
-        toast({ title: "Invalid Name", description: "Grade name is required.", variant: "destructive" });
+        toast({ title: "Nom invalide", description: "Le nom de la note est requis.", variant: "destructive" });
         return;
     }
 
@@ -40,10 +40,10 @@ export function AddGradeForm({ onAddGrade }: AddGradeFormProps) {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-2 pt-2 border-t">
-       <h4 className="text-sm font-medium text-muted-foreground pt-2">Add new grade</h4>
+       <h4 className="text-sm font-medium text-muted-foreground pt-2">Ajouter une nouvelle note</h4>
       <div className="flex gap-2">
         <Input
-          placeholder="Grade Name (e.g. Exam 2)"
+          placeholder="Nom de la note (ex: Examen 2)"
           value={name}
           onChange={(e) => setName(e.target.value)}
           className="h-9"
@@ -56,7 +56,7 @@ export function AddGradeForm({ onAddGrade }: AddGradeFormProps) {
       <div className="flex gap-2">
         <Input
           type="number"
-          placeholder="Score /20"
+          placeholder="Note /20"
           value={score}
           onChange={(e) => setScore(e.target.value === '' ? '' : parseFloat(e.target.value))}
           className="h-9"
@@ -67,7 +67,7 @@ export function AddGradeForm({ onAddGrade }: AddGradeFormProps) {
         />
         <Input
           type="number"
-          placeholder="Weight"
+          placeholder="Poids"
           value={weight}
           onChange={(e) => setWeight(e.target.value === '' ? '' : parseFloat(e.target.value))}
           className="h-9"
