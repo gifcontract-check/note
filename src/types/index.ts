@@ -11,3 +11,10 @@ export interface Course {
   coefficient: number;
   grades: Grade[];
 }
+
+export interface ExamEvent {
+  id: string;
+  title: string;
+  date: Date;
+  courseId: string | null;
+}
